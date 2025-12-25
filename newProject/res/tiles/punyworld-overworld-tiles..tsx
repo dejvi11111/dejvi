@@ -1,0 +1,3808 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tileset version="1.10" tiledversion="1.11.2" name="punyworld-overworld" tilewidth="16" tileheight="16" tilecount="1755" columns="27">
+ <image source="../punyworld-overworld-tileset.png" width="432" height="1040"/>
+ <tile id="108">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="114">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="119">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="120">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="121">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="122">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="123">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="127">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="128">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="129">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="130">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="135">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="136">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="137">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="138">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="139">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="140">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="142">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="146">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="147">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="148">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="149">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="150">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="154">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="155">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="156">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="157">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="162">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="163">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="164">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="165">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="166">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="168">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="173">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="174">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="175">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="176">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="177">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="189">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="190">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="191">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="192">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="193">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="194">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="195">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="196">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="197">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="198">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="199">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="200">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="201">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="202">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="203">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="204">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="205">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="206">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="216">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="217">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="218">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="219">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="220">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="221">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="222">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="223">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="224">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="225">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="226">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="227">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="228">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="229">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="230">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="231">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="232">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="233">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="243">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="244">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="245">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="246">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="247">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="248">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="249">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="250">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="251">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="252">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="253">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="254">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="255">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="256">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="257">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="258">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="259">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="260">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="270">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="270" duration="100"/>
+   <frame tileid="378" duration="100"/>
+   <frame tileid="486" duration="100"/>
+   <frame tileid="594" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="271">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="271" duration="100"/>
+   <frame tileid="379" duration="100"/>
+   <frame tileid="487" duration="100"/>
+   <frame tileid="595" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="272">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="272" duration="100"/>
+   <frame tileid="380" duration="100"/>
+   <frame tileid="488" duration="100"/>
+   <frame tileid="596" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="273">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="273" duration="100"/>
+   <frame tileid="381" duration="100"/>
+   <frame tileid="489" duration="100"/>
+   <frame tileid="597" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="275">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="275" duration="100"/>
+   <frame tileid="356" duration="100"/>
+   <frame tileid="437" duration="100"/>
+   <frame tileid="518" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="277">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="277" duration="100"/>
+   <frame tileid="358" duration="100"/>
+   <frame tileid="439" duration="100"/>
+   <frame tileid="520" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="278">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="278" duration="100"/>
+   <frame tileid="359" duration="100"/>
+   <frame tileid="440" duration="100"/>
+   <frame tileid="521" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="279">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="279" duration="100"/>
+   <frame tileid="360" duration="100"/>
+   <frame tileid="441" duration="100"/>
+   <frame tileid="522" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="280">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="280" duration="100"/>
+   <frame tileid="334" duration="100"/>
+   <frame tileid="388" duration="100"/>
+   <frame tileid="442" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="281">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="281" duration="100"/>
+   <frame tileid="335" duration="100"/>
+   <frame tileid="389" duration="100"/>
+   <frame tileid="443" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="282">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="282" duration="400"/>
+   <frame tileid="363" duration="400"/>
+   <frame tileid="444" duration="400"/>
+   <frame tileid="525" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="283">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="283" duration="400"/>
+   <frame tileid="364" duration="400"/>
+   <frame tileid="445" duration="400"/>
+   <frame tileid="526" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="284">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="284" duration="400"/>
+   <frame tileid="365" duration="400"/>
+   <frame tileid="446" duration="400"/>
+   <frame tileid="527" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="285">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="285" duration="400"/>
+   <frame tileid="339" duration="400"/>
+   <frame tileid="393" duration="400"/>
+   <frame tileid="447" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="286">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="286" duration="400"/>
+   <frame tileid="340" duration="400"/>
+   <frame tileid="394" duration="400"/>
+   <frame tileid="448" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="287">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="287" duration="200"/>
+   <frame tileid="368" duration="200"/>
+   <frame tileid="449" duration="200"/>
+   <frame tileid="530" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="288">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="288" duration="200"/>
+   <frame tileid="369" duration="200"/>
+   <frame tileid="450" duration="200"/>
+   <frame tileid="531" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="289">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="289" duration="200"/>
+   <frame tileid="370" duration="200"/>
+   <frame tileid="451" duration="200"/>
+   <frame tileid="532" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="290">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="290" duration="200"/>
+   <frame tileid="371" duration="200"/>
+   <frame tileid="452" duration="200"/>
+   <frame tileid="533" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="291">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="291" duration="200"/>
+   <frame tileid="372" duration="200"/>
+   <frame tileid="453" duration="200"/>
+   <frame tileid="534" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="292">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="292" duration="200"/>
+   <frame tileid="373" duration="200"/>
+   <frame tileid="454" duration="200"/>
+   <frame tileid="535" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="293">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="293" duration="200"/>
+   <frame tileid="374" duration="200"/>
+   <frame tileid="455" duration="200"/>
+   <frame tileid="536" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="294">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="294" duration="200"/>
+   <frame tileid="375" duration="200"/>
+   <frame tileid="456" duration="200"/>
+   <frame tileid="537" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="295">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="295" duration="200"/>
+   <frame tileid="376" duration="200"/>
+   <frame tileid="457" duration="200"/>
+   <frame tileid="538" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="296">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="296" duration="200"/>
+   <frame tileid="377" duration="200"/>
+   <frame tileid="458" duration="200"/>
+   <frame tileid="539" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="297">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="297" duration="100"/>
+   <frame tileid="405" duration="100"/>
+   <frame tileid="513" duration="100"/>
+   <frame tileid="621" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="298">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="298" duration="100"/>
+   <frame tileid="406" duration="100"/>
+   <frame tileid="514" duration="100"/>
+   <frame tileid="622" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="299">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="299" duration="100"/>
+   <frame tileid="407" duration="100"/>
+   <frame tileid="515" duration="100"/>
+   <frame tileid="623" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="300">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="300" duration="100"/>
+   <frame tileid="408" duration="100"/>
+   <frame tileid="516" duration="100"/>
+   <frame tileid="624" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="301">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="301" duration="100"/>
+   <frame tileid="382" duration="100"/>
+   <frame tileid="463" duration="100"/>
+   <frame tileid="544" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="302">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="302" duration="100"/>
+   <frame tileid="383" duration="100"/>
+   <frame tileid="464" duration="100"/>
+   <frame tileid="545" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="303">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="303" duration="100"/>
+   <frame tileid="384" duration="100"/>
+   <frame tileid="465" duration="100"/>
+   <frame tileid="546" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="304">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="304" duration="100"/>
+   <frame tileid="385" duration="100"/>
+   <frame tileid="466" duration="100"/>
+   <frame tileid="547" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="305">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="306">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="306" duration="100"/>
+   <frame tileid="387" duration="100"/>
+   <frame tileid="468" duration="100"/>
+   <frame tileid="549" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="307">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="307" duration="100"/>
+   <frame tileid="361" duration="100"/>
+   <frame tileid="415" duration="100"/>
+   <frame tileid="469" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="308">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="308" duration="100"/>
+   <frame tileid="362" duration="100"/>
+   <frame tileid="416" duration="100"/>
+   <frame tileid="470" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="309">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="309" duration="400"/>
+   <frame tileid="390" duration="400"/>
+   <frame tileid="471" duration="400"/>
+   <frame tileid="552" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="310">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="311">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="311" duration="400"/>
+   <frame tileid="392" duration="400"/>
+   <frame tileid="473" duration="400"/>
+   <frame tileid="554" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="312">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="312" duration="400"/>
+   <frame tileid="366" duration="400"/>
+   <frame tileid="420" duration="400"/>
+   <frame tileid="474" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="313">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="313" duration="400"/>
+   <frame tileid="367" duration="400"/>
+   <frame tileid="421" duration="400"/>
+   <frame tileid="475" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="314">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="314" duration="200"/>
+   <frame tileid="395" duration="200"/>
+   <frame tileid="476" duration="200"/>
+   <frame tileid="557" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="315">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="316">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="316" duration="200"/>
+   <frame tileid="397" duration="200"/>
+   <frame tileid="478" duration="200"/>
+   <frame tileid="559" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="317">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="317" duration="200"/>
+   <frame tileid="398" duration="200"/>
+   <frame tileid="479" duration="200"/>
+   <frame tileid="560" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="318">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="318" duration="200"/>
+   <frame tileid="399" duration="200"/>
+   <frame tileid="480" duration="200"/>
+   <frame tileid="561" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="319">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="319" duration="200"/>
+   <frame tileid="400" duration="200"/>
+   <frame tileid="481" duration="200"/>
+   <frame tileid="562" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="320">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="321">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="321" duration="200"/>
+   <frame tileid="402" duration="200"/>
+   <frame tileid="483" duration="200"/>
+   <frame tileid="564" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="322">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="322" duration="200"/>
+   <frame tileid="403" duration="200"/>
+   <frame tileid="484" duration="200"/>
+   <frame tileid="565" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="323">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="323" duration="200"/>
+   <frame tileid="404" duration="200"/>
+   <frame tileid="485" duration="200"/>
+   <frame tileid="566" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="324">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="324" duration="100"/>
+   <frame tileid="432" duration="100"/>
+   <frame tileid="540" duration="100"/>
+   <frame tileid="648" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="325">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="325" duration="100"/>
+   <frame tileid="433" duration="100"/>
+   <frame tileid="541" duration="100"/>
+   <frame tileid="649" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="326">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="326" duration="100"/>
+   <frame tileid="434" duration="100"/>
+   <frame tileid="542" duration="100"/>
+   <frame tileid="650" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="327">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+  <animation>
+   <frame tileid="327" duration="100"/>
+   <frame tileid="435" duration="100"/>
+   <frame tileid="543" duration="100"/>
+   <frame tileid="651" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="329">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="329" duration="100"/>
+   <frame tileid="410" duration="100"/>
+   <frame tileid="491" duration="100"/>
+   <frame tileid="572" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="331">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="331" duration="100"/>
+   <frame tileid="412" duration="100"/>
+   <frame tileid="493" duration="100"/>
+   <frame tileid="574" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="332">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="332" duration="100"/>
+   <frame tileid="413" duration="100"/>
+   <frame tileid="494" duration="100"/>
+   <frame tileid="575" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="333">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="333" duration="100"/>
+   <frame tileid="414" duration="100"/>
+   <frame tileid="495" duration="100"/>
+   <frame tileid="576" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="334">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="335">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="336">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="336" duration="400"/>
+   <frame tileid="417" duration="400"/>
+   <frame tileid="498" duration="400"/>
+   <frame tileid="579" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="337">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="337" duration="400"/>
+   <frame tileid="418" duration="400"/>
+   <frame tileid="499" duration="400"/>
+   <frame tileid="580" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="338">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="338" duration="400"/>
+   <frame tileid="419" duration="400"/>
+   <frame tileid="500" duration="400"/>
+   <frame tileid="581" duration="400"/>
+  </animation>
+ </tile>
+ <tile id="339">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="340">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="341">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="341" duration="200"/>
+   <frame tileid="422" duration="200"/>
+   <frame tileid="503" duration="200"/>
+   <frame tileid="584" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="342">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="342" duration="200"/>
+   <frame tileid="423" duration="200"/>
+   <frame tileid="504" duration="200"/>
+   <frame tileid="585" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="343">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="343" duration="200"/>
+   <frame tileid="424" duration="200"/>
+   <frame tileid="505" duration="200"/>
+   <frame tileid="586" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="346">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="346" duration="200"/>
+   <frame tileid="427" duration="200"/>
+   <frame tileid="508" duration="200"/>
+   <frame tileid="589" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="347">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="347" duration="200"/>
+   <frame tileid="428" duration="200"/>
+   <frame tileid="509" duration="200"/>
+   <frame tileid="590" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="348">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="348" duration="200"/>
+   <frame tileid="429" duration="200"/>
+   <frame tileid="510" duration="200"/>
+   <frame tileid="591" duration="200"/>
+  </animation>
+ </tile>
+ <tile id="351">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="351" duration="100"/>
+   <frame tileid="459" duration="100"/>
+   <frame tileid="567" duration="100"/>
+   <frame tileid="675" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="352">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="352" duration="100"/>
+   <frame tileid="460" duration="100"/>
+   <frame tileid="568" duration="100"/>
+   <frame tileid="676" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="353">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="353" duration="100"/>
+   <frame tileid="461" duration="100"/>
+   <frame tileid="569" duration="100"/>
+   <frame tileid="677" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="354">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="354" duration="100"/>
+   <frame tileid="462" duration="100"/>
+   <frame tileid="570" duration="100"/>
+   <frame tileid="678" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="356">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="358">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="359">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="360">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="361">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="362">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="363">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="364">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="365">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="366">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="367">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="368">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="369">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="370">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="371">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="372">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="373">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="374">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="375">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="376">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="377">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="378">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="379">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="380">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="381">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="382">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="383">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="384">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="385">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="386">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="387">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="388">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="389">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="390">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="391">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="392">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="393">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="394">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="395">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="396">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="397">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="398">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="399">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="400">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="401">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="402">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="403">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="404">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="405">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="406">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="407">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="408">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="410">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="412">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="413">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="414">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="415">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="416">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="417">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="418">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="419">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="420">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="421">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="422">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="423">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="424">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="427">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="428">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="429">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="432">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="433">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="434">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="435">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="437">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="439">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="440">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="441">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="442">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="443">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="444">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="445">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="446">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="447">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="448">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="449">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="450">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="451">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="452">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="453">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="454">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="455">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="456">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="457">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="458">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="459">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="460">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="461">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="462">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="463">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="464">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="465">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="466">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="467">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="468">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="469">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="470">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="471">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="472">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="473">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="474">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="475">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="476">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="477">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="478">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="479">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="480">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="481">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="482">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="483">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="484">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="485">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="486">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="487">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="488">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="489">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="491">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="493">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="494">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="495">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="498">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="499">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="500">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="503">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="504">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="505">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="508">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="509">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="510">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="513">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="514">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="515">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="516">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="518">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="520">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="521">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="522">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="525">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="526">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="527">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="530">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="531">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="532">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="533">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="534">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="535">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="536">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="537">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="538">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="539">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="540">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="541">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="542">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="543">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="544">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="545">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="546">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="547">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="548">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="549">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="552">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="553">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="554">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="557">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="558">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="559">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="560">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="561">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="562">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="563">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="564">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="565">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="566">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="567">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="568">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="569">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="570">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="572">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="574">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="575">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="576">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="579">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="580">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="581">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="584">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="585">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="586">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="589">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="590">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="591">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="594">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="595">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="596">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="597">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="598">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+  <animation>
+   <frame tileid="598" duration="100"/>
+   <frame tileid="599" duration="100"/>
+   <frame tileid="600" duration="100"/>
+   <frame tileid="601" duration="100"/>
+  </animation>
+ </tile>
+ <tile id="599">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="600">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="601">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="621">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="622">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="623">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="624">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="648">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="649">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="650">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="651">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="675">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="676">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="677">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="678">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="702">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="703">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="704">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="705">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="706">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="707">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="708">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="709">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="710">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="711">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="712">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="713">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="714">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="715">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="716">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="717">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="718">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="719">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="720">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="721">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="722">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="723">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="724">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="725">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="726">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="729">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="730">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="731">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="732">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="733">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="734">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="735">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="736">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="737">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="738">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="739">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="740">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="741">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="742">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="743">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="744">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="745">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="746">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="747">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="748">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="749">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="750">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="751">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="752">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="753">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="756">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="757">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="758">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="759">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="760">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="761">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="762">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="763">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="764">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="765">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="766">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="767">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="768">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="769">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="770">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="771">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="772">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="773">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="774">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="775">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="776">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="777">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="778">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="779">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="780">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="783">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="784">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="785">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="786">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="787">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="788">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="789">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="790">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="791">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="792">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="793">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="794">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="795">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="796">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="797">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="798">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="799">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="800">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="801">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="802">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="803">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="804">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="805">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="806">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="807">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="810">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="811">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="812">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="813">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="814">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="815">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="816">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="817">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="818">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="819">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="820">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="821">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="822">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="823">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="837">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="838">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="839">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="840">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="841">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="842">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="843">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="844">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="845">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="846">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="847">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="848">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="849">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="850">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="864">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="865">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="866">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="867">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="868">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="869">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="870">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="871">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="872">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="873">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="874">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="875">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="876">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="877">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="895">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="896">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="897">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="898">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="899">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="900">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="901">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="902">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="903">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="904">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="905">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="906">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="907">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="908">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="909">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="910">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="911">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="912">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="913">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="914">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="922">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="923">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="924">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="925">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="926">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="927">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="928">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="929">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="930">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="931">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="932">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="933">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="934">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="935">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="936">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="937">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="938">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="939">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="940">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="941">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="949">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="950">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="951">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="952">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="953">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="954">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="955">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="956">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="957">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="958">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="959">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="960">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="961">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="962">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="963">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="964">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="965">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="966">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="967">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="968">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="976">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="977">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="978">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="979">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="980">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="981">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="982">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="983">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="984">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="985">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="986">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="987">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="988">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="989">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="990">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="991">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="992">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="993">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="994">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="995">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1003">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1004">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1005">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1006">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1007">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1008">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1009">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="1010">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="1011">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="1012">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="1013">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1014">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1015">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1016">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1017">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1018">
+  <properties>
+   <property name="collision" type="bool" value="true"/>
+  </properties>
+ </tile>
+ <tile id="1019">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="1020">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="1021">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <tile id="1022">
+  <properties>
+   <property name="collision" type="bool" value="false"/>
+  </properties>
+ </tile>
+ <wangsets>
+  <wangset name="overworld" type="corner" tile="-1">
+   <wangcolor name="grass" color="#00ff00" tile="-1" probability="1"/>
+   <wangcolor name="dirt" color="#aaaa00" tile="-1" probability="1"/>
+   <wangcolor name="sand" color="#ffff00" tile="-1" probability="1"/>
+   <wangcolor name="cliff" color="#aaaa7f" tile="-1" probability="1"/>
+   <wangcolor name="air" color="#00e9ff" tile="-1" probability="1"/>
+   <wangcolor name="trees" color="#005500" tile="-1" probability="1"/>
+   <wangcolor name="river" color="#0000ff" tile="-1" probability="1"/>
+   <wangcolor name="seawater-light" color="#55ffff" tile="-1" probability="1"/>
+   <wangcolor name="seawater-medium" color="#00aaff" tile="-1" probability="1"/>
+   <wangcolor name="seawater-deep" color="#00007f" tile="-1" probability="1"/>
+   <wangcolor name="cliff-transparent" color="#c5c594" tile="-1" probability="1"/>
+   <wangcolor name="trees2" color="#00ff00" tile="-1" probability="1"/>
+   <wangtile tileid="0" wangid="0,1,0,1,0,1,0,1"/>
+   <wangtile tileid="1" wangid="0,1,0,1,0,1,0,1"/>
+   <wangtile tileid="2" wangid="0,1,0,1,0,1,0,1"/>
+   <wangtile tileid="10" wangid="0,1,0,2,0,1,0,1"/>
+   <wangtile tileid="11" wangid="0,1,0,2,0,2,0,1"/>
+   <wangtile tileid="12" wangid="0,1,0,1,0,2,0,1"/>
+   <wangtile tileid="13" wangid="0,2,0,2,0,2,0,1"/>
+   <wangtile tileid="14" wangid="0,1,0,2,0,2,0,2"/>
+   <wangtile tileid="22" wangid="0,1,0,3,0,1,0,1"/>
+   <wangtile tileid="23" wangid="0,1,0,3,0,3,0,1"/>
+   <wangtile tileid="24" wangid="0,1,0,1,0,3,0,1"/>
+   <wangtile tileid="25" wangid="0,3,0,3,0,3,0,1"/>
+   <wangtile tileid="26" wangid="0,1,0,3,0,3,0,3"/>
+   <wangtile tileid="27" wangid="0,1,0,1,0,1,0,1"/>
+   <wangtile tileid="28" wangid="0,1,0,1,0,1,0,1"/>
+   <wangtile tileid="29" wangid="0,1,0,1,0,1,0,1"/>
+   <wangtile tileid="37" wangid="0,2,0,2,0,1,0,1"/>
+   <wangtile tileid="38" wangid="0,2,0,2,0,2,0,2"/>
+   <wangtile tileid="39" wangid="0,1,0,1,0,2,0,2"/>
+   <wangtile tileid="40" wangid="0,2,0,2,0,1,0,2"/>
+   <wangtile tileid="41" wangid="0,2,0,1,0,2,0,2"/>
+   <wangtile tileid="49" wangid="0,3,0,3,0,1,0,1"/>
+   <wangtile tileid="50" wangid="0,3,0,3,0,3,0,3"/>
+   <wangtile tileid="51" wangid="0,1,0,1,0,3,0,3"/>
+   <wangtile tileid="52" wangid="0,3,0,3,0,1,0,3"/>
+   <wangtile tileid="53" wangid="0,3,0,1,0,3,0,3"/>
+   <wangtile tileid="54" wangid="0,1,0,1,0,1,0,1"/>
+   <wangtile tileid="55" wangid="0,1,0,1,0,1,0,1"/>
+   <wangtile tileid="56" wangid="0,1,0,1,0,1,0,1"/>
+   <wangtile tileid="64" wangid="0,2,0,1,0,1,0,1"/>
+   <wangtile tileid="65" wangid="0,2,0,1,0,1,0,2"/>
+   <wangtile tileid="66" wangid="0,1,0,1,0,1,0,2"/>
+   <wangtile tileid="67" wangid="0,1,0,2,0,1,0,2"/>
+   <wangtile tileid="68" wangid="0,2,0,1,0,2,0,1"/>
+   <wangtile tileid="76" wangid="0,3,0,1,0,1,0,1"/>
+   <wangtile tileid="77" wangid="0,3,0,1,0,1,0,3"/>
+   <wangtile tileid="78" wangid="0,1,0,1,0,1,0,3"/>
+   <wangtile tileid="79" wangid="0,1,0,3,0,1,0,3"/>
+   <wangtile tileid="80" wangid="0,3,0,1,0,3,0,1"/>
+   <wangtile tileid="108" wangid="0,1,0,4,0,1,0,1"/>
+   <wangtile tileid="109" wangid="0,1,0,4,0,4,0,1"/>
+   <wangtile tileid="110" wangid="0,1,0,1,0,4,0,1"/>
+   <wangtile tileid="111" wangid="0,4,0,4,0,4,0,1"/>
+   <wangtile tileid="112" wangid="0,1,0,4,0,4,0,4"/>
+   <wangtile tileid="113" wangid="0,5,0,5,0,5,0,5"/>
+   <wangtile tileid="119" wangid="0,5,0,11,0,5,0,5"/>
+   <wangtile tileid="120" wangid="0,5,0,11,0,11,0,5"/>
+   <wangtile tileid="121" wangid="0,5,0,5,0,11,0,5"/>
+   <wangtile tileid="122" wangid="0,11,0,11,0,11,0,5"/>
+   <wangtile tileid="123" wangid="0,5,0,11,0,11,0,11"/>
+   <wangtile tileid="135" wangid="0,4,0,4,0,1,0,1"/>
+   <wangtile tileid="136" wangid="0,4,0,4,0,4,0,4"/>
+   <wangtile tileid="137" wangid="0,1,0,1,0,4,0,4"/>
+   <wangtile tileid="138" wangid="0,4,0,4,0,1,0,4"/>
+   <wangtile tileid="139" wangid="0,4,0,1,0,4,0,4"/>
+   <wangtile tileid="146" wangid="0,11,0,11,0,5,0,5"/>
+   <wangtile tileid="147" wangid="0,11,0,11,0,11,0,11"/>
+   <wangtile tileid="148" wangid="0,5,0,5,0,11,0,11"/>
+   <wangtile tileid="149" wangid="0,11,0,11,0,5,0,11"/>
+   <wangtile tileid="150" wangid="0,11,0,5,0,11,0,11"/>
+   <wangtile tileid="162" wangid="0,4,0,1,0,1,0,1"/>
+   <wangtile tileid="163" wangid="0,4,0,1,0,1,0,4"/>
+   <wangtile tileid="164" wangid="0,1,0,1,0,1,0,4"/>
+   <wangtile tileid="165" wangid="0,1,0,4,0,1,0,4"/>
+   <wangtile tileid="166" wangid="0,4,0,1,0,4,0,1"/>
+   <wangtile tileid="173" wangid="0,11,0,5,0,5,0,5"/>
+   <wangtile tileid="174" wangid="0,11,0,5,0,5,0,11"/>
+   <wangtile tileid="175" wangid="0,5,0,5,0,5,0,11"/>
+   <wangtile tileid="176" wangid="0,5,0,11,0,5,0,11"/>
+   <wangtile tileid="177" wangid="0,11,0,5,0,11,0,5"/>
+   <wangtile tileid="189" wangid="0,5,0,6,0,5,0,5"/>
+   <wangtile tileid="190" wangid="0,5,0,6,0,6,0,5"/>
+   <wangtile tileid="191" wangid="0,5,0,5,0,6,0,5"/>
+   <wangtile tileid="192" wangid="0,5,0,6,0,5,0,5"/>
+   <wangtile tileid="193" wangid="0,5,0,6,0,6,0,5"/>
+   <wangtile tileid="194" wangid="0,5,0,5,0,6,0,5"/>
+   <wangtile tileid="195" wangid="0,6,0,6,0,6,0,5"/>
+   <wangtile tileid="196" wangid="0,5,0,6,0,6,0,6"/>
+   <wangtile tileid="198" wangid="0,5,0,12,0,5,0,5"/>
+   <wangtile tileid="199" wangid="0,5,0,12,0,12,0,5"/>
+   <wangtile tileid="200" wangid="0,5,0,5,0,12,0,5"/>
+   <wangtile tileid="201" wangid="0,5,0,12,0,5,0,5"/>
+   <wangtile tileid="202" wangid="0,5,0,12,0,12,0,5"/>
+   <wangtile tileid="203" wangid="0,5,0,5,0,12,0,5"/>
+   <wangtile tileid="204" wangid="0,12,0,12,0,12,0,5"/>
+   <wangtile tileid="205" wangid="0,5,0,12,0,12,0,12"/>
+   <wangtile tileid="216" wangid="0,6,0,6,0,5,0,5"/>
+   <wangtile tileid="217" wangid="0,6,0,6,0,6,0,6"/>
+   <wangtile tileid="218" wangid="0,5,0,5,0,6,0,6"/>
+   <wangtile tileid="219" wangid="0,6,0,6,0,5,0,5"/>
+   <wangtile tileid="221" wangid="0,5,0,5,0,6,0,6"/>
+   <wangtile tileid="222" wangid="0,6,0,6,0,5,0,6"/>
+   <wangtile tileid="223" wangid="0,6,0,5,0,6,0,6"/>
+   <wangtile tileid="225" wangid="0,12,0,12,0,5,0,5"/>
+   <wangtile tileid="226" wangid="0,12,0,12,0,12,0,12"/>
+   <wangtile tileid="227" wangid="0,5,0,5,0,12,0,12"/>
+   <wangtile tileid="228" wangid="0,12,0,12,0,5,0,5"/>
+   <wangtile tileid="230" wangid="0,5,0,5,0,12,0,12"/>
+   <wangtile tileid="231" wangid="0,12,0,12,0,5,0,12"/>
+   <wangtile tileid="232" wangid="0,12,0,5,0,12,0,12"/>
+   <wangtile tileid="243" wangid="0,6,0,5,0,5,0,5"/>
+   <wangtile tileid="244" wangid="0,6,0,5,0,5,0,6"/>
+   <wangtile tileid="245" wangid="0,5,0,5,0,5,0,6"/>
+   <wangtile tileid="246" wangid="0,6,0,5,0,5,0,5"/>
+   <wangtile tileid="247" wangid="0,6,0,5,0,5,0,6"/>
+   <wangtile tileid="248" wangid="0,5,0,5,0,5,0,6"/>
+   <wangtile tileid="249" wangid="0,6,0,5,0,6,0,5"/>
+   <wangtile tileid="250" wangid="0,5,0,6,0,5,0,6"/>
+   <wangtile tileid="252" wangid="0,12,0,5,0,5,0,5"/>
+   <wangtile tileid="253" wangid="0,12,0,5,0,5,0,12"/>
+   <wangtile tileid="254" wangid="0,5,0,5,0,5,0,12"/>
+   <wangtile tileid="255" wangid="0,12,0,5,0,5,0,5"/>
+   <wangtile tileid="256" wangid="0,12,0,5,0,5,0,12"/>
+   <wangtile tileid="257" wangid="0,5,0,5,0,5,0,12"/>
+   <wangtile tileid="258" wangid="0,12,0,5,0,12,0,5"/>
+   <wangtile tileid="259" wangid="0,5,0,12,0,5,0,12"/>
+   <wangtile tileid="277" wangid="0,1,0,7,0,1,0,1"/>
+   <wangtile tileid="278" wangid="0,1,0,7,0,7,0,1"/>
+   <wangtile tileid="279" wangid="0,1,0,1,0,7,0,1"/>
+   <wangtile tileid="280" wangid="0,7,0,7,0,7,0,1"/>
+   <wangtile tileid="281" wangid="0,1,0,7,0,7,0,7"/>
+   <wangtile tileid="282" wangid="0,3,0,8,0,3,0,3"/>
+   <wangtile tileid="283" wangid="0,3,0,8,0,8,0,3"/>
+   <wangtile tileid="284" wangid="0,3,0,3,0,8,0,3"/>
+   <wangtile tileid="285" wangid="0,8,0,8,0,8,0,3"/>
+   <wangtile tileid="286" wangid="0,3,0,8,0,8,0,8"/>
+   <wangtile tileid="287" wangid="0,8,0,9,0,8,0,8"/>
+   <wangtile tileid="288" wangid="0,8,0,9,0,9,0,8"/>
+   <wangtile tileid="289" wangid="0,8,0,8,0,9,0,8"/>
+   <wangtile tileid="290" wangid="0,9,0,9,0,9,0,8"/>
+   <wangtile tileid="291" wangid="0,8,0,9,0,9,0,9"/>
+   <wangtile tileid="292" wangid="0,9,0,10,0,9,0,9"/>
+   <wangtile tileid="293" wangid="0,9,0,10,0,10,0,9"/>
+   <wangtile tileid="294" wangid="0,9,0,9,0,10,0,9"/>
+   <wangtile tileid="295" wangid="0,10,0,10,0,10,0,9"/>
+   <wangtile tileid="296" wangid="0,9,0,10,0,10,0,10"/>
+   <wangtile tileid="304" wangid="0,7,0,7,0,1,0,1"/>
+   <wangtile tileid="305" wangid="0,7,0,7,0,7,0,7"/>
+   <wangtile tileid="306" wangid="0,1,0,1,0,7,0,7"/>
+   <wangtile tileid="307" wangid="0,7,0,7,0,1,0,7"/>
+   <wangtile tileid="308" wangid="0,7,0,1,0,7,0,7"/>
+   <wangtile tileid="309" wangid="0,8,0,8,0,3,0,3"/>
+   <wangtile tileid="310" wangid="0,8,0,8,0,8,0,8"/>
+   <wangtile tileid="311" wangid="0,3,0,3,0,8,0,8"/>
+   <wangtile tileid="312" wangid="0,8,0,8,0,3,0,8"/>
+   <wangtile tileid="313" wangid="0,8,0,3,0,8,0,8"/>
+   <wangtile tileid="314" wangid="0,9,0,9,0,8,0,8"/>
+   <wangtile tileid="315" wangid="0,9,0,9,0,9,0,9"/>
+   <wangtile tileid="316" wangid="0,8,0,8,0,9,0,9"/>
+   <wangtile tileid="317" wangid="0,9,0,9,0,8,0,9"/>
+   <wangtile tileid="318" wangid="0,9,0,8,0,9,0,9"/>
+   <wangtile tileid="319" wangid="0,10,0,10,0,9,0,9"/>
+   <wangtile tileid="320" wangid="0,10,0,10,0,10,0,10"/>
+   <wangtile tileid="321" wangid="0,9,0,9,0,10,0,10"/>
+   <wangtile tileid="322" wangid="0,10,0,10,0,9,0,10"/>
+   <wangtile tileid="323" wangid="0,10,0,9,0,10,0,10"/>
+   <wangtile tileid="331" wangid="0,7,0,1,0,1,0,1"/>
+   <wangtile tileid="332" wangid="0,7,0,1,0,1,0,7"/>
+   <wangtile tileid="333" wangid="0,1,0,1,0,1,0,7"/>
+   <wangtile tileid="336" wangid="0,8,0,3,0,3,0,3"/>
+   <wangtile tileid="337" wangid="0,8,0,3,0,3,0,8"/>
+   <wangtile tileid="338" wangid="0,3,0,3,0,3,0,8"/>
+   <wangtile tileid="341" wangid="0,9,0,8,0,8,0,8"/>
+   <wangtile tileid="342" wangid="0,9,0,8,0,8,0,9"/>
+   <wangtile tileid="343" wangid="0,8,0,8,0,8,0,9"/>
+   <wangtile tileid="346" wangid="0,10,0,9,0,9,0,9"/>
+   <wangtile tileid="347" wangid="0,10,0,9,0,9,0,10"/>
+   <wangtile tileid="348" wangid="0,9,0,9,0,9,0,10"/>
+  </wangset>
+  <wangset name="pathways" type="edge" tile="-1">
+   <wangcolor name="dirt-paths" color="#aaaa00" tile="-1" probability="1"/>
+   <wangcolor name="sand paths" color="#ffff00" tile="-1" probability="1"/>
+   <wangcolor name="water-paths" color="#0000ff" tile="-1" probability="1"/>
+   <wangtile tileid="3" wangid="0,0,0,0,1,0,0,0"/>
+   <wangtile tileid="4" wangid="0,0,1,0,1,0,0,0"/>
+   <wangtile tileid="5" wangid="0,0,1,0,1,0,1,0"/>
+   <wangtile tileid="6" wangid="0,0,0,0,1,0,1,0"/>
+   <wangtile tileid="15" wangid="0,0,0,0,2,0,0,0"/>
+   <wangtile tileid="16" wangid="0,0,2,0,2,0,0,0"/>
+   <wangtile tileid="17" wangid="0,0,2,0,2,0,2,0"/>
+   <wangtile tileid="18" wangid="0,0,0,0,2,0,2,0"/>
+   <wangtile tileid="30" wangid="1,0,0,0,1,0,0,0"/>
+   <wangtile tileid="31" wangid="1,0,1,0,1,0,0,0"/>
+   <wangtile tileid="32" wangid="1,0,1,0,1,0,1,0"/>
+   <wangtile tileid="33" wangid="1,0,0,0,1,0,1,0"/>
+   <wangtile tileid="42" wangid="2,0,0,0,2,0,0,0"/>
+   <wangtile tileid="43" wangid="2,0,2,0,2,0,0,0"/>
+   <wangtile tileid="44" wangid="2,0,2,0,2,0,2,0"/>
+   <wangtile tileid="45" wangid="2,0,0,0,2,0,2,0"/>
+   <wangtile tileid="57" wangid="1,0,0,0,0,0,0,0"/>
+   <wangtile tileid="58" wangid="1,0,1,0,0,0,0,0"/>
+   <wangtile tileid="59" wangid="1,0,1,0,0,0,1,0"/>
+   <wangtile tileid="60" wangid="1,0,0,0,0,0,1,0"/>
+   <wangtile tileid="69" wangid="2,0,0,0,0,0,0,0"/>
+   <wangtile tileid="70" wangid="2,0,2,0,0,0,0,0"/>
+   <wangtile tileid="71" wangid="2,0,2,0,0,0,2,0"/>
+   <wangtile tileid="72" wangid="2,0,0,0,0,0,2,0"/>
+   <wangtile tileid="85" wangid="0,0,1,0,0,0,0,0"/>
+   <wangtile tileid="86" wangid="0,0,1,0,0,0,1,0"/>
+   <wangtile tileid="87" wangid="0,0,0,0,0,0,1,0"/>
+   <wangtile tileid="97" wangid="0,0,2,0,0,0,0,0"/>
+   <wangtile tileid="98" wangid="0,0,2,0,0,0,2,0"/>
+   <wangtile tileid="99" wangid="0,0,0,0,0,0,2,0"/>
+   <wangtile tileid="270" wangid="0,0,0,0,3,0,0,0"/>
+   <wangtile tileid="271" wangid="0,0,3,0,3,0,0,0"/>
+   <wangtile tileid="272" wangid="0,0,3,0,3,0,3,0"/>
+   <wangtile tileid="273" wangid="0,0,0,0,3,0,3,0"/>
+   <wangtile tileid="297" wangid="3,0,0,0,3,0,0,0"/>
+   <wangtile tileid="298" wangid="3,0,3,0,3,0,0,0"/>
+   <wangtile tileid="299" wangid="3,0,3,0,3,0,3,0"/>
+   <wangtile tileid="300" wangid="3,0,0,0,3,0,3,0"/>
+   <wangtile tileid="324" wangid="3,0,0,0,0,0,0,0"/>
+   <wangtile tileid="325" wangid="3,0,3,0,0,0,0,0"/>
+   <wangtile tileid="326" wangid="3,0,3,0,0,0,3,0"/>
+   <wangtile tileid="327" wangid="3,0,0,0,0,0,3,0"/>
+   <wangtile tileid="352" wangid="0,0,3,0,0,0,0,0"/>
+   <wangtile tileid="353" wangid="0,0,3,0,0,0,3,0"/>
+   <wangtile tileid="354" wangid="0,0,0,0,0,0,3,0"/>
+  </wangset>
+ </wangsets>
+</tileset>
